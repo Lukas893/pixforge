@@ -1,0 +1,19 @@
+{
+  "name": "pixforge",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:infra": "docker compose up -d",
+    "down:infra": "docker compose down",
+    "dev:api": "pnpm --filter @pixforge/api dev",
+    "dev:web": "pnpm --filter @pixforge/web dev",
+    "db:generate": "pnpm --filter @pixforge/api db:generate",
+    "db:migrate": "pnpm --filter @pixforge/api db:migrate",
+    "db:seed": "pnpm --filter @pixforge/api db:seed",
+    "test": "pnpm --filter @pixforge/api test"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
