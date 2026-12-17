@@ -5,7 +5,6 @@ services:
     plan: free
     region: ohio
     buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm --filter @pixforge/shared build && pnpm --filter @pixforge/api build
-    preDeployCommand: pnpm db:migrate
     startCommand: pnpm --filter @pixforge/api start
     healthCheckPath: /health
     autoDeploy: true
